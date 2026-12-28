@@ -1,0 +1,39 @@
+/* 색은 게임(css/style.css)에서 가져왔다 */
+@font-face {
+  font-family: 'Song Myung';
+  src: url('song-myung-400.woff2') format('woff2');
+  font-display: swap;
+}
+:root {
+  --fog: #d5dedb;
+  --ink: #12262b;
+  --lamp: #8a4703;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fog: #0c1a1f;
+    --ink: #dbe5e1;
+    --lamp: #f0a640;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fog);
+  color: var(--ink);
+  font: 1.0625rem/1.75 -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+main, footer { max-width: 40rem; margin: 0 auto; padding: 0 1.375rem; }
+main { padding-top: 3rem; }
+h1, h2 { font-family: 'Song Myung', 'AppleMyungjo', serif; font-weight: 400; line-height: 1.35; text-wrap: balance; }
+h1 { font-size: 2rem; margin: 0 0 1.5rem; }
+h2 { font-size: 1.375rem; margin: 2.5rem 0 0.5rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: 0.375rem; }
+a { color: var(--lamp); text-underline-offset: 0.2em; }
+footer { margin-top: 3rem; padding-bottom: 3rem; }
+footer a { display: inline-block; padding: 0.75rem 0; }
